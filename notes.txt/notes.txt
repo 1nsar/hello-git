@@ -3,3 +3,6 @@ This is the second line
 Here is the third line
 
 This is the change I need to make :) 
+
+Summary:
+We have three lines
